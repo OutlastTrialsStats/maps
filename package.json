@@ -15,9 +15,9 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.3.0",
-    "@fontsource/courier-prime": "^5.3.0",
-    "@fontsource/special-elite": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource/courier-prime": "^5.3.1",
+    "@fontsource/special-elite": "^5.3.1",
     "@primeuix/themes": "^1.2.5",
     "ajv": "^8.20.0",
     "d3-selection": "^3.0.1",
@@ -25,11 +25,11 @@
     "pinia": "^4.1.0",
     "primeicons": "^8.0.2",
     "primevue": "^4.5.5",
-    "vue": "^3.5.45",
+    "vue": "^3.5.47",
     "vue-router": "^5.4.0"
   },
   "devDependencies": {
-    "@types/d3-selection": "^3.0.12",
+    "@types/d3-selection": "^3.0.14",
     "@types/d3-zoom": "^3.0.9",
     "@vitejs/plugin-vue": "^6.0.10",
     "@vue/eslint-config-prettier": "^10.2.0",
