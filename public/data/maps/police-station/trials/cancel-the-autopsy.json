@@ -236,14 +236,14 @@
         ],
         "path": "v-85 h85 v-55 h25 v80 h-65 v60 z"
       },
-      "flags": [
-        "noWalls"
-      ],
       "innerLines": [
         {
           "path": "M0,0 v-85 h85 v-55 M110,-140 v80 h-65 v60 h-45 v-1",
           "style": "wall"
         }
+      ],
+      "flags": [
+        "noWalls"
       ]
     },
     {
@@ -2287,6 +2287,146 @@
         800
       ],
       "roomId": "ug-room-34"
+    },
+    {
+      "id": "pl-0127",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        465,
+        750
+      ],
+      "roomId": "ug-room-33"
+    },
+    {
+      "id": "pl-0128",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        600,
+        725
+      ],
+      "roomId": "ug-room-34"
+    },
+    {
+      "id": "pl-0129",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        715,
+        590
+      ],
+      "roomId": "ug-room-52"
+    },
+    {
+      "id": "pl-0130",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        645,
+        570
+      ],
+      "roomId": "ug-room-52"
+    },
+    {
+      "id": "pl-0131",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        115,
+        535
+      ],
+      "roomId": "ug-room-11"
+    },
+    {
+      "id": "pl-0132",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        140,
+        655
+      ],
+      "roomId": "ug-room-06"
+    },
+    {
+      "id": "pl-0133",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        115,
+        680
+      ],
+      "roomId": "ug-room-06"
+    },
+    {
+      "id": "pl-0134",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        420,
+        460
+      ],
+      "roomId": "ug-dogs"
+    },
+    {
+      "id": "pl-0135",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        285,
+        380
+      ],
+      "roomId": "ug-room-30"
+    },
+    {
+      "id": "pl-0136",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        520,
+        340
+      ],
+      "roomId": "ug-room-20"
+    },
+    {
+      "id": "pl-0137",
+      "element": "key",
+      "floor": -1,
+      "pos": [
+        265,
+        430
+      ],
+      "roomId": "ug-room-02"
+    },
+    {
+      "id": "pl-0138",
+      "element": "electronic-lock",
+      "floor": -1,
+      "pos": [
+        385,
+        685
+      ],
+      "roomId": "ug-gymnasium"
+    },
+    {
+      "id": "pl-0139",
+      "element": "electronic-lock",
+      "floor": -1,
+      "pos": [
+        415,
+        655
+      ],
+      "roomId": "ug-gymnasium"
+    },
+    {
+      "id": "pl-0140",
+      "element": "electronic-lock",
+      "floor": -1,
+      "pos": [
+        480,
+        680
+      ],
+      "roomId": "ug-gymnasium"
     }
   ],
   "routes": [],
@@ -2483,6 +2623,16 @@
       "path": "M145,570 v25",
       "strokeWidth": 3,
       "color": "#111114"
+    },
+    {
+      "id": "shape-0006",
+      "floor": -1,
+      "path": "M290,640 h10"
+    },
+    {
+      "id": "shape-0007",
+      "floor": -1,
+      "path": "M345,640 h-20"
     }
   ]
 }
